@@ -1,40 +1,21 @@
-import type { Metadata } from "next";
-import type { ReactNode } from "react";
-import "./globals.css";
+import type { Metadata, Viewport } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "AI Business OS — Deployment Verification",
+  title: 'Wanted Barber Shop – prémium barbershop Szegeden',
   description:
-    "A verification deployment confirming that an AI Business OS instance is live, secure, and operating as intended.",
+    'Wanted Barber Shop, Honvéd tér 5, Szeged. Hajvágás, szakálligazítás és klasszikus borotválás. Foglalj időpontot online.',
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body>
-        <header className="site-header">
-          <div className="container header-inner">
-            <a href="/" className="brand">
-              AI Business OS
-            </a>
-            <nav aria-label="Primary">
-              <a className="nav-link" href="/#status-form">
-                Status &amp; Contact
-              </a>
-            </nav>
-          </div>
-        </header>
-        <main>{children}</main>
-        <footer className="site-footer">
-          <div className="container footer-inner">
-            <p className="footer-brand">AI Business OS</p>
-            <p className="footer-lang">Site language: English</p>
-            <a className="footer-link" href="/#status-form">
-              Report an issue or ask a question
-            </a>
-          </div>
-        </footer>
-      </body>
+    <html lang="hu">
+      <body>{children}</body>
     </html>
   );
 }
